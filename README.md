@@ -8,9 +8,19 @@ Personal site for **Bryan Johnston** (Product manager). A small, static homepage
 |------|---------|
 | `index.html` | Homepage content (name, bio, links) |
 | `assets/styles.css` | Layout, typography, atmospheric background |
+| `assets/fonts/` | Self-hosted Fraunces + Karla (woff2) and SIL OFL licenses |
 | `.nojekyll` | Skip Jekyll so Pages serves the HTML/CSS as-is |
 
 No build step, no theme, no npm/Gemfile.
+
+## 国内访问说明
+
+本站为纯静态页面，**不依赖境外第三方资源**（无 Google Fonts、外链脚本或外链字体）。
+
+- 西文字体：`assets/fonts/` 下的 Fraunces、Karla（`.woff2`），由 `assets/styles.css` 的 `@font-face` 本地加载。
+- 许可证：SIL Open Font License 1.1 — 见 `assets/fonts/OFL-Fraunces.txt`、`assets/fonts/OFL-Karla.txt`（允许自托管与嵌入）。
+- 中文：不打包中文字库；回退系统字体（如 PingFang SC、Microsoft YaHei、Noto Sans SC 等）。
+- 打开页面时，网络请求应仅为同源的 HTML / CSS / 字体文件。
 
 ## Edit the site
 
